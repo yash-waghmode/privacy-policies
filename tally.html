@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tally — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px;
+      line-height: 1.6;
+      color: #111111;
+      background: #FFFFFF;
+    }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    .meta { color: #6B6B6B; font-size: 14px; margin-bottom: 24px; }
+    .card {
+      background: #F6F6F6;
+      border: 1px solid #E5E5E5;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for Tally</h1>
+  <div class="meta">Effective date: December 19, 2026 · Developer: Yash Waghmode</div>
+
+  <div class="card">
+    <strong>Short version:</strong> Tally is an offline-first habit tracker. Your habits, streaks, notes, and backups stay strictly on your device. We have no accounts, no cloud servers, and no analytics tracking.
+  </div>
+
+  <h2>1. Data Stored on Your Device</h2>
+  <p>Tally stores your habit titles, icons, schedules, check-in history, accent preferences, and reminder times locally on your phone using Android's private app database (Room / SharedPreferences). We cannot see, access, or collect this data.</p>
+
+  <h2>2. Backups</h2>
+  <p>When you export a JSON backup, Tally saves the file solely to the location you choose via Android's Storage Access Framework. You control where backups live and when to delete them.</p>
+
+  <h2>3. Biometric App Lock</h2>
+  <p>If you enable App Lock, authentication is handled entirely by Android's built-in <code>BiometricPrompt</code>. Tally never receives or stores fingerprint, face, or PIN data.</p>
+
+  <h2>4. Purchases &amp; Ads</h2>
+  <ul>
+    <li><strong>Tally Pro (one-time unlock):</strong> Processed exclusively through Google Play Billing. We do not collect or store payment details.</li>
+    <li><strong>Free version banner ads:</strong> When ads are enabled in production builds, a single non-intrusive banner may be shown on the Stats screen via Google AdMob, which may collect standard advertising identifiers per <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Upgrading to Tally Pro completely disables ad loading.</li>
+  </ul>
+
+  <h2>5. Notifications &amp; Permissions</h2>
+  <p>Tally requests notification permission only to deliver offline habit reminders you configure. Reminders are scheduled locally on your device via <code>AlarmManager</code>.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>Tally does not knowingly collect personal information from children under 13.</p>
+
+  <h2>7. Contact</h2>
+  <p>If you have questions about this privacy policy, reach out via the developer contact email listed on Tally's Google Play Store listing.</p>
+</body>
+</html>
